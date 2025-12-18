@@ -13,6 +13,15 @@ export class ProcessSqsToKafka {
   ) {}
 
   async run(payload: ProcessSqsToKafkaDTO): Promise<void> {
+    // ✅ Intentional failure to test retries + DLQ:
+    // If the timestamp ends with an even digit, we fail this record.
+    // Example: 1705315800 -> ends with 0 (even) => throw
+    if (payload.timestamp % 2 === 0) {
+      throw new Error(
+        `Intentional DLQ test error: timestamp ends in an even number (timestamp=${payload.timestamp})`,
+      );
+    }
+
     /**
      * Must match Avro schema (id: 100085):
      * {

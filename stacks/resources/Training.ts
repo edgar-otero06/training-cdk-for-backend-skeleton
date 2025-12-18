@@ -77,7 +77,8 @@ export class Training {
         })
         // Trigger SQS (usa ARN de la cola)
         .addSqsTrigger(getEnv(Env.SQS_QUEUE_ARN), {
-          batchSize: 3,
+          // Keep 1 record per invocation to make DLQ/retry behavior easier to observe in CloudWatch
+          batchSize: 1,
           reportBatchItemFailures: true,
         });
   }

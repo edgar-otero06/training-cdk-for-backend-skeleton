@@ -1,0 +1,23 @@
+{
+  "Records": [
+    {
+      "EventSource": "aws:sns",
+      "EventVersion": "1.0",
+      "EventSubscriptionArn": "arn:aws:sns:us-east-1:123456789012:test-training-entity-topic:12345678-1234-1234-1234-123456789012",
+      "Sns": {
+        "Type": "Notification",
+        "MessageId": "95df01b4-ee54-4cb9-bbd3-41fbef38a838",
+        "TopicArn": "arn:aws:sns:us-east-1:123456789012:test-training-entity-topic",
+        "Subject": "TrainingSendEvent",
+        "Message": "{\"type\":\"TrainingSendEvent\",\"payload\":{\"eventType\":\"training-completed\",\"datetime\":\"2024-01-15T10:30:00.000Z\",\"timestamp\":1705315800000}}",
+        "Timestamp": "2024-01-15T10:30:00.000Z",
+        "SignatureVersion": "1",
+        "Signature": "EXAMPLE",
+        "SigningCertUrl": "EXAMPLE",
+        "UnsubscribeUrl": "EXAMPLE",
+        "MessageAttributes": {}
+      }
+    }
+  ]
+}
+

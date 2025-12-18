@@ -1,0 +1,14 @@
+{
+  "layerMappings": {
+    "/opt/nodejs": "layers/common"
+  },
+  "envFiles": [
+    ".env"
+  ],
+  "ignoreLayerFilesOnScan": true,
+  "debug": false,
+  "exclude": [
+    "dist/**",
+    "node_modules/**"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "version": "2.0",
+  "routeKey": "GET /v1/training",
+  "rawPath": "/v1/training",
+  "rawQueryString": "",
+  "headers": {
+    "content-type": "application/json",
+    "authorization": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJPbmxpbmUgSldUIEJ1aWxkZXIiLCJpYXQiOjE3NTAyNDQxMTcsImV4cCI6MTc4MTc4MDExNywiYXVkIjoid3d3LmV4YW1wbGUuY29tIiwic3ViIjoianJvY2tldEBleGFtcGxlLmNvbSIsImlkYyI6IjkwMjA3IiwiaWR1IjoiMzEyMzEyMzEyIiwiYXBwbGljYXRpb25WZXJzaW9uIjoiY29sb21iaWEifQ.O4RQfvUFuVpi1DhP-mXc7_oOp8xRHaSw9OvWdLEd5Fg"
+  },
+  "requestContext": {
+    "accountId": "123456789012",
+    "apiId": "api123",
+    "domainName": "api.example.com",
+    "domainPrefix": "api",
+    "http": {
+      "method": "GET",
+      "path": "/v1/training",
+      "protocol": "HTTP/1.1",
+      "sourceIp": "127.0.0.1",
+      "userAgent": "lambda-running"
+    },
+    "requestId": "test-request-id",
+    "routeKey": "GET /v1/training",
+    "stage": "$default",
+    "time": "09/Jan/20:00 +0000",
+    "timeEpoch": 1704768000000,
+    "authorizer": {
+      "lambda": {
+        "organization": {
+          "id": "org-123",
+          "legacyId": "90207"
+        },
+        "user": {
+          "email": "test@example.com",
+          "id": "user-123",
+          "isAccountant": false,
+          "legacyBasicToken": "basic-token-123",
+          "legacyId": "312312312"
+        },
+        "type": "colombia",
+        "applicationVersion": "colombia"
+      }
+    }
+  },
+  "isBase64Encoded": false
+}
+
